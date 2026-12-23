@@ -1,6 +1,6 @@
 # Master System translation claims
 
-This is an initial catalog. Translation research is ongoing. An empty patch list does not establish that a game is untranslated.
+Claims are open. Check for unlisted projects and releases before starting a translation.
 
 Check [titles.json](titles.json) for listed games and [claims.json](claims.json) for active projects.
 Open an issue for missing games, corrections or third-party patch reports.
@@ -10,7 +10,7 @@ Open an issue for missing games, corrections or third-party patch reports.
 <!-- board:start -->
 _No active claims._
 
-Of the 52 games on the list: 10 have no English patch recorded, 0 only an unfinished one, 6 a complete English patch, and 36 are already in English.
+Of the 39 games on the list: 6 have no English patch recorded, 0 only an unfinished one, 6 a complete English patch, and 27 are already in English.
 <!-- board:end -->
 
 ## Using it
@@ -43,7 +43,7 @@ Exit codes are 0 for accepted, 1 for taken,
 3 for review, 70 for errors or rejection and 75 for pending. Try a preview without publishing changes:
 
 ```bash
-python3 claim.py --dry-run claim "Aventuras da TV Colosso, As"
+python3 claim.py --dry-run claim "Castelo Ra-Tim-Bum"
 ```
 
 - Claim, refresh, pause and drop your own projects. Use plain text notes. Shared claims
